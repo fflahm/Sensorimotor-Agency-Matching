@@ -5,7 +5,7 @@
 </p>
 
 <div style="width: 100%; text-align: center; margin:auto;">
-    <img style="width:100%" src="teasers/fig2.png">
+    <img style="width:100%" src="teasers/figure_2.png">
 </div>
 
 ## Tested Environments
@@ -24,13 +24,23 @@ This repository has been tested and verified to work correctly on the following 
 
 ## Installation
 
-### Setup Simulation
-Download and unzip NVIDIA Isaac Sim 4.5.0 (Standalone) from the official download page, choosing the link corresponding to your operating system:
-https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/download.html.
+### For Testbeds Gridworld-2D and RTS-Arena
+Run:
+```shell
+conda create -n sa_match python=3.10
+conda activate sa_match
+pip install -r requirements.txt
+```
+
+Extra procedures for RTS-Arena:
+1. For Installing StarCraft II game, see [SMAC](https://github.com/oxwhirl/smac) or [SMACv2](https://github.com/oxwhirl/smacv2).
+2. Copy the `Self_Test` directory in this repository to path `$SC2PATH/Maps/Self_Test`.
+
+### For Testbed Phys-3D
+Download and unzip NVIDIA Isaac Sim 4.5.0 (Standalone) from the [official download page](https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/download.html), choosing the link corresponding to your operating system.
 
 Then set the environment variable `ISAACSIM_ROOT`, for example: `set ISAACSIM_ROOT="D:\isaacsim"` (Windows) or `export ISAACSIM_ROOT=/home/user/isaac-sim-4.5.0` (Linux).
 
-### Install Dependencies
 Run:
 ```shell
 # Windows
@@ -58,39 +68,23 @@ The necessary assets will be downloaded to the `assets` directory.
 - Human baseline(TBD)
 - **Random baseline**: Set `--model random`.
 
-### Single Scenario
-You may familiarize yourself with a single inference scenario in **MirrorBench** by running commands like:
+### Gridworld-2D
 ```shell
-# Windows
-%ISAACSIM_ROOT%\python.bat  inference.py --body male_0 --hand mano_white --mark splash --level 1 --model gpt-4o
-
-# Linux
-$ISAACSIM_ROOT/python.sh  inference.py --body male_0 --hand mano_white --mark splash --level 1 --model gpt-4o
-```
-For each evaluation run, the framework automatically generates logs, observations, and result summaries in `logs` and `results` directories.
-
-### Full Evaluation
-We also provide scripts for full evaluation with over 5,000 inference steps per MLLM. To use them, run:
-```shell
-# Windows
-evaluate.bat MODEL_NAME
-
-# Linux
-./evaluate.sh MODEL_NAME
+conda activate sa_match
+python inference.py --home test --env 2d --model gpt-4o --seed 42
 ```
 
-<!-- ## Citation
+### RTS-Arena
+```shell
+conda activate sa_match
+python inference.py --home test --env sc2 --model gpt-4o --seed 42
+```
 
-If you find our work interesting, please feel free to cite our paper:
+### Phys-3D
+```shell
+# Windows
+%ISAACSIM_ROOT%\python.bat  inference.py --home test --env isaac --model gpt-4o --seed 42
 
-```bibtex
-@misc{guo2026mirrorbenchevaluatingselfcentricintelligence,
-      title={MirrorBench: Evaluating Self-centric Intelligence in MLLMs by Introducing a Mirror}, 
-      author={Shengyu Guo and Tongrui Ye and Jianbo Zhang and Zicheng Zhang and Chunyi Li and Guangtao Zhai},
-      year={2026},
-      eprint={2604.14785},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2604.14785}, 
-}
-``` -->
+# Linux
+$ISAACSIM_ROOT/python.sh  inference.py --home test --env isaac --model gpt-4o --seed 42
+```
