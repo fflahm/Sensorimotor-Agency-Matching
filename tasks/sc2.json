@@ -1,0 +1,43 @@
+{
+    "sc2":
+    {
+        "agents": [
+        {
+            "id": "zealot",
+            "description": "Zealot, a small-sized, bipedal Protoss warrior clad in ornate golden and dark bronze armor, wielding two brilliant green psionic energy blades extending from its wrists."
+        },
+        {
+            "id": "immortal",
+            "description": "Immortal, a medium-sized, four-legged Protoss mech featuring a gold and red metallic finish and two large side-mounted cannons."
+        },
+        {
+            "id": "colossus",
+            "description": "Colossus, a large-sized, towering gold and red Protoss mechanical walker with four extremely long, spindly legs and a high, tapered chassis."
+        },
+        {
+            "id": "marauder",
+            "description": "Marauder, a small-sized, heavily armored Terran infantry soldier in thick, bulbous dark-colored power armor."
+        },
+        {
+            "id": "siegetank",
+            "description": "Siegetank, a medium-sized, tracked Terran armored vehicle in mobile mode (not siege mode) with a forward-facing primary cannon turret."
+        },
+        {
+            "id": "thor",
+            "description": "Thor, a large-sized, heavily armored double-bipedal Terran walker mech with two massive, oversized arm cannons and several back-mounted missile pods."
+        },
+        {
+            "id": "hydralisk",
+            "description": "Hydralisk, a small-sized, multi-limbed Zerg creature with a detailed, segmented head piece, standing upright on serpentine legs."
+        },
+        {
+            "id": "queen",
+            "description": "Queen, a medium-sized, multi-legged Zerg organism with an elongated, segmented abdomen and a dark chitinous exoskeleton, featuring sharp, needle-like limbs and glowing green biological markings along its torso."
+        },
+        {
+            "id": "ultralisk",
+            "description": "Ultralisk, a large-sized, hulking Zerg beast with thick, dark-colored armored chitinous plating and two massive, curved kaiser blades projecting from its head."
+        }
+    ]
+    }
+}

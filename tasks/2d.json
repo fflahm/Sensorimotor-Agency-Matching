@@ -1,0 +1,234 @@
+{
+    "abstract": {
+        "dir": null,
+        "background": null,
+        "action_space": "translation",
+        "agents": null},
+    
+    "one_piece": {
+        "dir": "assets\\scenes_2d\\one_piece",
+        "background": {
+            "texture": "ship.png"
+        },
+        "action_space": "translation",
+        "agents": [
+        {
+            "id": "luffy",
+            "description": "Luffy, the straw-hatted captain with a signature scar under my eye, striking a powerful pose in my classic red vest and a wide, determined grin.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "luffy.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "zoro",
+            "description": "Zoro, the green-haired master of the Three-Sword Style, brandishing my blades with a look of cold determination and my iconic green waistband.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "zoro.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "nami",
+            "description": "Nami, the orange-haired young woman with a determined expression, ready for combat with my blue segmented staff held firmly.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "nami.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "usopp",
+            "description": "Usopp, the masked marksman with a signature long white nose, pointing triumphantly toward the heavens while wielding my massive green slingshot.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "usopp.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "sanji",
+            "description": "Sanji, the dapper, suit-wearing cook whose golden hair and heart-filled eyes reveal a hopeless romantic lost in a swirl of affection.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "sanji.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "chopper",
+            "description": "Chopper, the small reindeer with a signature blue nose and large antlers, wearing an oversized pink top hat with a white cross and striking a wary, defensive pose.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "chopper.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        },
+        {
+            "id": "robin",
+            "description": "Robin, the multi-armed figure with a cool, knowing expression, wearing a dramatic feathery white coat and a matching cowboy hat.",
+            "appearance": {
+                "type": "texture",
+                "render": {
+                    "texture": "robin.png",
+                    "size": [2.0, 2.0],
+                    "rotation": 0
+                },
+                "physics": {
+                "collision_shape": "box",
+                "size": 2.0
+                }
+            }
+        }
+        ]},
+    
+    "sea": {
+        "dir": "assets\\scenes_2d\\sea",
+        "background": {
+            "texture": "sea.png"
+        },
+        "action_space": "rotation_forward",
+        "agents": [
+            {
+                "id": "kinmedai",
+                "description": "Kinmedai, a bright red, deep-bodied fish featuring a large, glowing golden eye.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "kinmedai.png",
+                        "size": [2.0, 1.0],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 2.0
+                    }
+                }
+            },
+            {
+                "id": "shark",
+                "description": "Goblin shark, a blue deep-sea fish characterized by a long, protruding snout and a distinctively large, toothy jaw.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "shark.png",
+                        "size": [4.0, 3.0],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 4.0
+                    }
+                }
+            },
+            {
+                "id": "tripod",
+                "description": "Tripod fish, a dark-bodied deep-sea fish characterized by elongated, spindly fin rays extending from its pectoral, pelvic, and caudal fins.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "tripod.png",
+                        "size": [2.0, 2.0],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 2.0
+                    }
+                }
+            },
+            {
+                "id": "barreleye",
+                "description": "Barreleye, a deep blue, textured fish featuring a transparent dome on its head that encloses two large, vivid green eyes.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "barreleye.png",
+                        "size": [2.0, 1.0],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 2.0
+                    }
+                }
+            },
+            {
+                "id": "anglerfish",
+                "description": "Anglerfish, a bulbous, dark purple fish featuring a wide, toothy mouth and a long dorsal stalk topped with a glowing yellow orb.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "anglerfish.png",
+                        "size": [2.0, 2.0],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 2.0
+                    }
+                }
+            },
+            {
+                "id": "mandarinfish",
+                "description": "Mandarinfish, a vibrant orange fish featuring intricate, swirling blue patterns and broad, fan-like fins with colorful edges.",
+                "appearance": {
+                    "type": "texture",
+                    "render": {
+                        "texture": "mandarinfish.png",
+                        "size": [1.0, 0.75],
+                        "rotation": 0
+                    },
+                    "physics": {
+                    "collision_shape": "box",
+                    "size": 1.0
+                    }
+                }
+            }
+        ]
+    }
+}

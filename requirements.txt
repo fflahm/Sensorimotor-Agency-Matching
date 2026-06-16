@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+matplotlib>=3.7
+openai>=1.0.0
+absl-py>=1.4
+pysc2>=3.0.0
+s2clientprotocol>=4.10.1.75800.0
+protobuf>=3.20,<3.21
+pygame>=2.0.0

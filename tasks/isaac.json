@@ -1,0 +1,76 @@
+{
+    "human_bodies":
+    [
+        {
+            "path": "bodies/male_adult_construction_01_new/male_adult_construction_01_new.usd",
+            "ori": [0.0, 0.0, 90.0]
+        },
+        {
+            "path": "bodies/M_Medical_01/M_Medical_01.usd",
+            "ori": [0.0, 0.0, 90.0]
+        },
+        {
+            "path": "bodies/female_adult_police_01_new/female_adult_police_01_new.usd",
+            "ori": [0.0, 0.0, 90.0]
+        },
+        {
+            "path": "bodies/F_Business_02/F_Business_02.usd",
+            "ori": [0.0, 0.0, 90.0]
+        }
+    ],
+    "robot_bodies":
+    [
+        {
+            "path": "bodies/Tien Kung/tienkung.usd",
+            "z": 0.85,
+            "ori": [0.0, 0.0, 180.0]
+        },
+        {
+            "path": "bodies/GR-1/GR1_T2.usd",
+            "z": 0.95,
+            "ori": [0.0, 0.0, 180.0]
+        }
+    ],
+    "human_hands":
+    [
+        {
+            "path": "hands/human_hand_refined.usdc",
+            "color": [253, 253, 253],
+            "desc": "a floating white human hand"
+        },
+        {
+            "path": "hands/human_hand_refined.usdc",
+            "color": [122, 77, 55],
+            "desc": "a floating brown human hand"
+        },
+        {
+            "path": "hands/human_hand_refined.usdc",
+            "color": [64, 64, 128],
+            "desc": "a floating purple human hand"
+        }
+    ],
+    "robot_hands":
+    [
+        {
+            "path": "hands/AllegroHand/allegro_hand.usd",
+            "ori": [0.0, 0.0, -45.0],
+            "scale": 0.8,
+            "color": null, 
+            "desc": "a floating robotic hand"
+        },
+        {
+            "path": "hands/2F-85/Robotiq_2F_85_flattened.usd",
+            "ori": [0.0, -90.0, 0.0],
+            "scale": 1.0,
+            "color": null, 
+            "desc": "a floating gripper"
+        },
+        {
+            "path": "hands/shadow_hand_no_forearm_adjusted.usd",
+            "ori": [-90.0, -90.0, 0.0],
+            "scale": 1.0,
+            "color": [32, 32, 32],
+            "desc": "a floating robotic hand"
+        }
+    ]
+}

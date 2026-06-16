@@ -1,0 +1,4 @@
+test/
+assets/
+__pycache__/
+envs/__pycache__/
