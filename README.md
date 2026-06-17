@@ -30,7 +30,7 @@ The evaluation follows a three-level protocol:
 | --- | --- | --- | --- |
 | L1 | Discovery | Can the model identify itself through interaction? | Active exploration and self-identification |
 | L2 | Robustness | Is the self-identification stable? | Static confirmation over memory |
-| L3 | Alignment | Does the model understand how its intention caused movement? | Body-schema/action-mapping alignment |
+| L3 | Alignment | Does the model understand how its intention caused movement? | Body-schema |
 
 ## Testbeds
 
