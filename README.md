@@ -2,7 +2,7 @@
 
 <p align="center">
    <a href="https://github.com/fflahm/Sensorimotor-Agency-Matching" target="_blank">🌐 Project Page (TBD)</a> |
-   <a href="https://github.com/fflahm/Sensorimotor-Agency-Matching" target="_blank">🤗 Data (TBD)</a> |
+   <a href="https://huggingface.co/datasets/flahm/SensorimotorAgencyMatchingAssets" target="_blank">🤗 Data</a> |
    <a href="https://github.com/fflahm/Sensorimotor-Agency-Matching" target="_blank">📃 Paper (TBD)</a>
 </p>
 
