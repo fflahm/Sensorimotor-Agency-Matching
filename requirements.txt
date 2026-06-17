@@ -3,6 +3,7 @@ pandas>=2.0
 pillow>=10.0
 matplotlib>=3.7
 openai>=1.0.0
+huggingface_hub>=0.23.0
 absl-py>=1.4
 pysc2>=3.0.0
 s2clientprotocol>=4.10.1.75800.0

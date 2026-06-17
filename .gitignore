@@ -1,4 +1,6 @@
 test/
 assets/
+assets.zip
 __pycache__/
 envs/__pycache__/
+.cursor/
