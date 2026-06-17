@@ -17,7 +17,7 @@
 
 ## Overview
 
-Recent MLLMs show strong visual understanding and embodied reasoning, but it remains unclear whether they can establish a functional sense of self under interaction. Inspired by developmental psychology, this benchmark treats self-awareness as an ability that emerges through sensorimotor exploration: an agent starts without privileged access to its identity or action mapping, then gradually resolves uncertainty by observing the consequences of its own actions.
+Recent MLLMs show strong visual understanding and embodied reasoning, but it remains unclear whether they can establish a functional sense of self under interaction. Inspired by developmental psychology, this benchmark treats self-awareness as an ability that emerges through sensorimotor exploration: an agent starts without privileged access to its identity or action mapping, then gradually resolves uncertainty by interacting with the environment.
 
 We operationalize this idea as **Sensorimotor Agency Matching**, where a model must solve two coupled problems in a multi-agent environment:
 
@@ -29,8 +29,8 @@ The evaluation follows a three-level protocol:
 | Level | Name | Question | What is measured |
 | --- | --- | --- | --- |
 | L1 | Discovery | Can the model identify itself through interaction? | Active exploration and self-identification |
-| L2 | Robustness | Is the self-identification stable when asked again from the recorded trajectory? | Static confirmation over L1 history |
-| L3 | Alignment | Does the model understand how its action numbers caused movement? | Body-schema/action-mapping alignment |
+| L2 | Robustness | Is the self-identification stable? | Static confirmation over memory |
+| L3 | Alignment | Does the model understand how its intention caused movement? | Body-schema/action-mapping alignment |
 
 ## Testbeds
 
@@ -84,7 +84,7 @@ RTS-Arena requires a local StarCraft II installation.
 
 ### 4. Prepare Phys-3D
 
-Phys-3D requires NVIDIA Isaac Sim 4.5.0 Standalone. Download it from the [official Isaac Sim page](https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/download.html), then set `ISAACSIM_ROOT`.
+Phys-3D requires NVIDIA Isaac Sim 4.5.0 Standalone. Download it from the [official Isaac Sim page](https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/download.html), then set `ISAACSIM_ROOT`. For example:
 
 ```shell
 # Windows
@@ -164,7 +164,7 @@ Each run creates a timestamped directory under `--home`, including:
 - `obs/`: saved observations used during evaluation.
 - `logs_env.txt` and `logs_agent.txt`: environment and agent logs.
 
-## Repository Structure
+<!-- ## Repository Structure
 
 ```text
 .
@@ -179,4 +179,4 @@ Each run creates a timestamped directory under `--home`, including:
 |-- tasks/             # Environment/task configuration files
 |-- download.py        # Asset downloader
 `-- requirements.txt   # Python dependencies for 2D and RTS-Arena
-```
+``` -->
