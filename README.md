@@ -1,9 +1,9 @@
 # Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching
 
 <p align="center">
-   <a href="https://github.com/fflahm/Sensorimotor-Agency-Matching" target="_blank">🌐 Project Page (TBD)</a> |
+   <a href="https://fflahm.github.io/vk-self-page" target="_blank">🌐 Project Page</a> |
    <a href="https://huggingface.co/datasets/flahm/SensorimotorAgencyMatchingAssets" target="_blank">🤗 Data</a> |
-   <a href="https://github.com/fflahm/Sensorimotor-Agency-Matching" target="_blank">📃 Paper (TBD)</a>
+   <a href="https://arxiv.org/abs/2612.24503" target="_blank">📃 Paper</a>
 </p>
 
 <p align="center">
